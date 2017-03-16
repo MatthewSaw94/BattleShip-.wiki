@@ -1,1 +1,3 @@
-Welcome to the BattleShip- wiki!
+Welcome to the BattleShip!
+
+
