@@ -1,4 +1,4 @@
-GAMES SCREENS
+![Gameplay_startgame](Resources/Images/Gameplay_startgame.JPG)GAMES SCREENS
 
 ![title-screen](Resources/Images/Title_Screen.PNG)
 ![Gameplay_Start](Resources/Images/Gameplay_Start.JPG)
@@ -6,3 +6,4 @@ GAMES SCREENS
 ![Gameplay_Placing_Battleships(Accepting)](Resources/Images/Gameplay_Placing_Battleships(Accepting).JPG)
 ![GamePlay_DifferentWeapon](Resources/Images/GamePlay_DifferentWeapon.JPG)
 
+![Gameplay_startgame](Resources/Images/Gameplay_startgame.JPG)
