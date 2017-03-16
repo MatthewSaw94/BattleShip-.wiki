@@ -5,7 +5,7 @@ Title: BattleShip
 Team Members:
 * Name: Seng Choon Saw
 * Student ID: 101471458
-`\n`
+
 * Name: Malaka Perera
 * Student ID: 101065042
 
