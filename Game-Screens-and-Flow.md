@@ -1,9 +1,8 @@
-![Gameplay_startgame](Resources/Images/Gameplay_startgame.JPG)GAMES SCREENS
-
+GAMES SCREENS
 ![title-screen](Resources/Images/Title_Screen.PNG)
 ![Gameplay_Start](Resources/Images/Gameplay_Start.JPG)
 ![Gameplay_Placing_Battleships.](Resources/Images/Gameplay_Placing_Battleships.JPG)
 ![Gameplay_Placing_Battleships(Accepting)](Resources/Images/Gameplay_Placing_Battleships(Accepting).JPG)
 ![GamePlay_DifferentWeapon](Resources/Images/GamePlay_DifferentWeapon.JPG)
-
 ![Gameplay_startgame](Resources/Images/Gameplay_startgame.JPG)
+![Gameplay_start](Resources/Images/gameplay2.gif)
