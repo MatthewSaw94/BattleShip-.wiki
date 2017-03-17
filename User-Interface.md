@@ -39,3 +39,8 @@ This is the first game play screen, player can select shots to place in the tile
 
 
 
+GAME SCORE SCREEN
+
+![GameReport(End of the game)](Resources/Images/GameReport(End of the game).JPG)
+
+
