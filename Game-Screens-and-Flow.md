@@ -10,3 +10,4 @@ GAMES SCREENS
 ![gameplayHitting a target](Resources/Images/gameplayHitting a target.JPG)
 ![GameReport](Resources/Images/GameReport(End of the game).JPG)
 ![GameOver_screen](Resources/Images/GameOver_screen.JPG)
+![GameOver Screen](Resources/Images/GameOver Screen.JPG)
