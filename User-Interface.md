@@ -41,9 +41,9 @@ This is the first game play screen, player can select shots to place in the tile
 
 GAME SCORE SCREEN
 
-![GameReport1](Resources/Images/GameReport1.JPG)
+![GameReport1](Resources/Images/GameOver Screen.JPG)
 
-
+This 
 
 
 
