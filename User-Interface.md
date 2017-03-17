@@ -41,9 +41,11 @@ This is the first game play screen, player can select shots to place in the tile
 
 GAME SCORE SCREEN
 
-![GameReport1](Resources/Images/GameOver Screen.JPG)
+![GameOverScreen](Resources/Images/GameOverScreen.JPG)
 
-This 
+This is the game score screen after each battle is over. It displays AI's score & Player's score with shots fired, accuracy and player can start the next level or use the password that has given in the screen.
+
+
 
 
 
