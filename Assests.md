@@ -17,8 +17,7 @@ Game theme Image
 ![game play](Resources/Images/gameplay2.gif)
 
 Win theme image
-
-![](Resources/Images/GameOver Screen.JPG)
+![Win theme](Resources/Images/GameOver Screen.JPG)
 
 Lose theme image
 ![Lose theme](Resources/Images/GameOver_screen.JPG)
