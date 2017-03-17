@@ -19,6 +19,7 @@ Game theme Image
 Win theme image
 
 ![](Resources/Images/GameOver Screen.JPG)
+
 Lose theme image
 ![Lose theme](Resources/Images/GameOver_screen.JPG)
 
