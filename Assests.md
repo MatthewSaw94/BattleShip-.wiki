@@ -18,4 +18,3 @@ Game theme Image
 
 Lose theme image
 ![Lose theme](Resources/Images/GameOver_screen.JPG)
-
