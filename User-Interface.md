@@ -46,6 +46,12 @@ GAME SCORE SCREEN
 This is the game score screen after each battle is over. It displays AI's score & Player's score with shots fired, accuracy and player can start the next level or use the password that has given in the screen.
 
 
+GAME OVER SCREEN
+
+![GameOver_screen](Resources/Images/GameOver_screen.JPG)
+
+When the player wins the battles more than AI player the will be over and it display this screen when the Player has won the game.
+
 
 
 
