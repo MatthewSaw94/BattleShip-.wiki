@@ -11,6 +11,7 @@ Composer=Mark Knight
 Arranger = Gil Espeche
 
 Title Screen Image
+![](Resources/Images/Title_Screeen.JPG)
  
 
 
