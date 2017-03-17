@@ -30,6 +30,7 @@ Player can select the weapon mode in the battleship each one has different featu
 
 
 
+
 GAMEPLAY SCREEN #2 (Weapon Selection)
 
 ![gameplay screen](Resources/Images/gameplay2.gif)
