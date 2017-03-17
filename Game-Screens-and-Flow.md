@@ -1,4 +1,5 @@
 GAMES SCREENS
+
 ![title-screen](Resources/Images/Title_Screen.PNG)
 ![Gameplay_Start](Resources/Images/Gameplay_Start.JPG)
 ![Gameplay_Placing_Battleships.](Resources/Images/Gameplay_Placing_Battleships.JPG)
@@ -6,3 +7,6 @@ GAMES SCREENS
 ![GamePlay_DifferentWeapon](Resources/Images/GamePlay_DifferentWeapon.JPG)
 ![Gameplay_startgame](Resources/Images/Gameplay_Start.JPG)
 ![Gameplay_start](Resources/Images/gameplay2.gif)
+![gameplayHitting a target](Resources/Images/gameplayHitting a target.JPG)
+![GameReport(End of the game)](Resources/Images/GameReport(End of the game).JPG)
+![GameOver Screen](Resources/Images/GameOver Screen.JPG)
