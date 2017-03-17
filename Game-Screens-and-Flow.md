@@ -8,5 +8,3 @@ GAMES SCREENS
 ![Gameplay_startgame](Resources/Images/Gameplay_Start.JPG)
 ![Gameplay_start](Resources/Images/gameplay2.gif)
 ![gameplayHitting a target](Resources/Images/gameplayHitting a target.JPG)
-![GameReport(End of the game)](Resources/Images/GameReport(End of the game).JPG)
-![GameOver Screen](Resources/Images/GameOver Screen.JPG)
