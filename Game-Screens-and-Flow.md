@@ -15,16 +15,13 @@ GamePlay Screen - Choosing Ship classes
 GamePlay - Accepting Ship locations
 ![Gameplay_Placing_Battleships(Accepting)](Resources/Images/Gameplay_Placing_Battleships(Accepting).JPG)
 
-Title Screen
+GamePlay - Choosing a weapon
 ![GamePlay_DifferentWeapon](Resources/Images/GamePlay_DifferentWeapon.JPG)
 
-Title Screen
-![Gameplay_startgame](Resources/Images/Gameplay_Start.JPG)
-
-Title Screen
+GamePlay - playing game
 ![Gameplay_start](Resources/Images/gameplay2.gif)
 
-Title Screen
+Gameplay - Hitting a target
 ![gameplayHitting a target](Resources/Images/gameplayHitting a target.JPG)
 
 Title Screen
