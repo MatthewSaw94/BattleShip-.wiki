@@ -26,7 +26,8 @@ Gameplay - Hitting a target
 ![Hitting a target](Resources/Images/gameplayHittingATarget.JPG)
 
 Game Score Screen
-![GameReport](Resources/Images/GameReport.JPG)
+
+![game Report](Resources/Images/GameReport.JPG)
 
 Title Screen
 ![GameOver_screen](Resources/Images/GameOverReport.JPG)
