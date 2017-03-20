@@ -23,6 +23,8 @@ GamePlay - playing game
 
 Gameplay - Hitting a target
 
+
+
 ![Hitting a target](Resources/Images/gameplayHittingATarget.JPG)
 
 Game Score Screen
