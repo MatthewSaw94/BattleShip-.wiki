@@ -22,7 +22,8 @@ GamePlay - playing game
 ![Gameplay_start](Resources/Images/gameplay2.gif)
 
 Gameplay - Hitting a target
-![gameplayHitting a target](Resources/Images/gameplayHitting a target.JPG)
+
+![Hitting a target](Resources/Images/gameplayHitting a target.JPG)
 
 Title Screen
 ![GameReport](Resources/Images/GameReport(End of the game).JPG)
