@@ -23,13 +23,13 @@ GamePlay - playing game
 
 Gameplay - Hitting a target
 
-![Hitting a target](Resources/Images/gameplayHitting a target.JPG)
+![Hitting a target](Resources/Images/gameplayHittingATarget.JPG)
+
+Game Score Screen
+![GameReport](Resources/Images/GameReport.JPG)
 
 Title Screen
-![GameReport](Resources/Images/GameReport(End of the game).JPG)
-
-Title Screen
-![GameOver_screen](Resources/Images/GameOver_screen.JPG)
+![GameOver_screen](Resources/Images/GameOverReport.JPG)
 
 Title Screen
 ![GameOver Screen](Resources/Images/GameOver Screen.JPG)
