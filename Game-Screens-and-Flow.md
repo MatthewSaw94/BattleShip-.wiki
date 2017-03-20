@@ -1,7 +1,7 @@
 GAMES SCREENS
 
-Title Screen
-![title-screen](Resources/Images/Title_Screen.PNG)
+Game Menu Screen
+![game Menu-screen](Resources/Images/Title_Screen.PNG)
 
 Title Screen
 ![Gameplay_Start](Resources/Images/Gameplay_Start.JPG)
