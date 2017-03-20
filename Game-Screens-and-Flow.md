@@ -1,15 +1,18 @@
 GAMES SCREENS
 
 Game Menu Screen
+
 ![game Menu-screen](Resources/Images/Title_Screen.PNG)
 
-Title Screen
+GamePlay Start Screen
+
 ![Gameplay_Start](Resources/Images/Gameplay_Start.JPG)
 
-Title Screen
+GamePlay Screen - Choosing Ship classes
+
 ![Gameplay_Placing_Battleships.](Resources/Images/Gameplay_Placing_Battleships.JPG)
 
-Title Screen
+GamePlay - Accepting Ship locations
 ![Gameplay_Placing_Battleships(Accepting)](Resources/Images/Gameplay_Placing_Battleships(Accepting).JPG)
 
 Title Screen
