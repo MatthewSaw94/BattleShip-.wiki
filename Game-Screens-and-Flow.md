@@ -25,7 +25,7 @@ Gameplay - Hitting a target
 
 
 
-![Hitting a target](Resources/Images/gameplayHittingATarget.JPG)
+![Hitting a target](Resources/Images/gameplayHitting_a_target.JPG)
 
 Game Score Screen
 
