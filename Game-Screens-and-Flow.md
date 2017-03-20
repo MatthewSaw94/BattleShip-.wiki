@@ -29,8 +29,8 @@ Game Score Screen
 
 ![game Report](Resources/Images/GameReport.JPG)
 
-Title Screen
+Game Over Report Screen
 ![GameOver_screen](Resources/Images/GameOverReport.JPG)
 
-Title Screen
+Game Over Animation screen
 ![GameOver Screen](Resources/Images/GameOver Screen.JPG)
