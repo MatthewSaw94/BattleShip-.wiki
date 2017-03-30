@@ -1,15 +1,15 @@
 # Coding Standards for Battleship
 
 **Camel Casing**
-- Use camel casing for method arguments and local variables
+- Use camel casing for method arguments and local variables.
 Example: clearScreen, addPlayer, removeItem
 
 **Pascal Casing**
-- Use pascal casing for class names and method names
+- Use pascal casing for class names and method names.
 Example: DeletePlayer, MoveObject
 
 **Hungarian Notation**
-- Do not use hungarian notation or any other type of identification in identifiers
+- Do not use hungarian notation or any other type of identification in identifiers.
 Example: 
 **Correct**
 int counter;
@@ -20,7 +20,7 @@ int iCounter;
 string strName;
 
 **Screaming Caps**
-- Do not use screaming caps for constants or readonly variable
+- Do not use screaming caps for constants or readonly variable.
 Example:
 **Correct**
 public static const string ShippingType = "DropShip";
@@ -29,7 +29,7 @@ public static const string ShippingType = "DropShip";
 public static const string SHIPPINGTYPE = "DropShip";
 
 **Abbreviations**
-- Avoid using abbreviations
+- Avoid using abbreviations.
 Example:
 **Correct**
 UserGroup userGroup;
@@ -40,7 +40,7 @@ UserGroup usrGrp;
 Assignment empAss;
 
 **Use Pascal Casing for Abbreviations**
--Do use pascal casing for abbreviations 3 characters or more
+-Do use pascal casing for abbreviations 3 characters or more.
 Example:
 HtmlHelper htmlHelper;
 FtpTransfer ftpTransfer;
@@ -59,7 +59,7 @@ public DateTime client_Appointment;
 private DateTime _clientAppointment;
 
 **Predefined Type Names**
-- Do use predefined type names instead of system type names like Int16, Single, UInt64, etc
+- Do use predefined type names instead of system type names like Int16, Single, UInt64, etc.
 Example:
 **Correct**
 string firstName;
@@ -70,7 +70,7 @@ String firstName;
 Int32 lastIndex;
 
 **Noun or Noun Phrases**
-- Do use noun or noun phrases to name a class
+- Do use noun or noun phrases to name a class.
 Example:
 **public class Employee{}**
 **public class BusinessLocation{}**
