@@ -11,31 +11,31 @@ Example: DeletePlayer, MoveObject
 **Hungarian Notation**
 - Do not use hungarian notation or any other type of identification in identifiers
 Example: 
-**correct**
+**Correct**
 int counter;
 string name;
 
-**avoid**
+**Avoid**
 int iCounter;
 string strName;
 
 **Screaming Caps**
 - Do not use screaming caps for constants or readonly variable
 Example:
-**correct**
+**Correct**
 public static const string ShippingType = "DropShip";
 
-**avoid**
+**Avoid**
 public static const string SHIPPINGTYPE = "DropShip";
 
 **Abbreviations**
 - Avoid using abbreviations
 Example:
-**correct**
+**Correct**
 UserGroup userGroup;
 Assignment employeeAssignment;
 
-**avoid**
+**Avoid**
 UserGroup usrGrp;
 Assignment empAss;
 
@@ -49,10 +49,10 @@ UIControl uiControl;
 **Underscores**
 -Do not use underscores in identifiers. Exception: you can prefix private static variables with an underscore.
 Example: 
-**correct**
+**Correct**
 public DateTime clientAppointment;
 
-**avoid**
+**Avoid**
 public DateTime client_Appointment;
 
 **//Exception**
@@ -65,7 +65,7 @@ Example:
 string firstName;
 int lastIndex;
 
-**avoid**
+**Avoid**
 String firstName;
 Int32 lastIndex;
 
