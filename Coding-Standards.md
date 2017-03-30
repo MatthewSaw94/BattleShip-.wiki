@@ -55,7 +55,7 @@ public DateTime clientAppointment;
 **Avoid**
 public DateTime client_Appointment;
 
-**//Exception**
+**Exception**
 private DateTime _clientAppointment;
 
 **Predefined Type Names**
