@@ -11,3 +11,9 @@
 * When any player wins/loses the game, the interface do not give the feedback regarding the same.
 
 * When you click the right arrow the ship should move right. But it's not working properly.
+
+* Three grids away from cursor when placing the location of the ship in deployment mode.
+
+* Rotation buttons for ship isn’t working.
+
+* Can’t locate each ship separately within the grid.
