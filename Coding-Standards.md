@@ -91,3 +91,4 @@ class Program
       }
 }
 
+We will also be following https://msdn.microsoft.com/en-us/library/ff926074.aspx for further C# Coding Conventions. 
