@@ -14,6 +14,6 @@
 
 * Three grids away from cursor when placing the location of the ship in deployment mode. - **Matthew**
 
-* Rotation buttons for ship isn’t working. Melisa
+* Rotation buttons for ship isn’t working. **Melisa**
 
 * Can’t locate each ship separately within the grid.- **Melisa**
