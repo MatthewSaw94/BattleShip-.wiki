@@ -24,6 +24,6 @@ The decision has been made to use the following coding standard:
    * To avoid exceptions and increase performance by skipping unnecessary comparisons, use && and || instead of & and | 
      when performing comparisons.
 1. **New operators**
-* Use the concise form of object instantiation, with implicit typing, as shown in the following declaration.
-* Example: 
+   * Use the concise form of object instantiation, with implicit typing, as shown in the following declaration.
+   * Example: 
 Shape newShape = new Shape();
