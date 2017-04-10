@@ -1,8 +1,8 @@
 The decision has been made to use the following coding standard:
-**Camel Casing**
-* Use for method arguments and local variables.
-**Pascal Casing**
-* Use for class names and method names.
+1. **Camel Casing**
+1. * Use for method arguments and local variables.
+1. **Pascal Casing**
+1. * Use for class names and method names.
 **Abbreviations**
 * Avoid using abbreviations.
 ** Alignment**
