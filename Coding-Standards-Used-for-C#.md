@@ -5,7 +5,7 @@ The decision has been made to use the following coding standard:
    * Use for class names and method names.
 1. **Abbreviations**
    * Avoid using abbreviations.
-1. ** Alignment**
+1.** Alignment **
    * Align the curly brackets accordingly. 
 1. **Underscores**
    * Use underscore only for variables. Ex: private int _number;
